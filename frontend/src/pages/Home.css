@@ -1,0 +1,187 @@
+.home { padding-top: 64px; }
+
+.hero {
+  position: relative;
+  padding: 100px 0 80px;
+  overflow: hidden;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(99,102,241,0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 28px;
+  position: relative;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(99,102,241,0.08);
+  color: var(--accent);
+  padding: 6px 16px;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(99,102,241,0.2);
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-family: var(--font-heading);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--accent), #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  max-width: 520px;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: var(--surface);
+  border-radius: 16px;
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  padding: 6px 6px 6px 0;
+  gap: 0;
+  max-width: 700px;
+  width: 100%;
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  padding: 0 16px;
+}
+
+.search-field input {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  padding: 10px 0;
+  font-size: 0.95rem;
+}
+
+.search-icon { font-size: 1rem; flex-shrink: 0; }
+.search-divider { width: 1px; height: 32px; background: var(--border); flex-shrink: 0; }
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.hero-stat strong { font-family: var(--font-heading); font-size: 1.4rem; color: var(--text); }
+.hero-stat span { font-size: 0.8rem; color: var(--text-muted); }
+.stat-divider { width: 1px; height: 32px; background: var(--border); }
+
+/* Categories */
+.categories-section { padding: 80px 0; }
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 28px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.category-card {
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.category-card:hover { border-color: var(--accent); background: rgba(99,102,241,0.03); }
+.category-name { font-weight: 600; font-size: 0.9rem; }
+.category-arrow { color: var(--accent); font-size: 1.1rem; }
+
+/* Featured */
+.featured-section {
+  padding: 0 0 80px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px;
+  color: var(--text-muted);
+}
+.empty-state a { color: var(--accent); }
+
+/* CTA */
+.cta-section { padding: 0 0 80px; }
+.cta-card {
+  background: linear-gradient(135deg, var(--accent) 0%, #7c3aed 100%);
+  border-radius: 24px;
+  padding: 60px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  gap: 32px;
+}
+.cta-card h2 { font-size: 2rem; margin-bottom: 8px; }
+.cta-card p { opacity: 0.8; font-size: 1rem; }
+.cta-buttons { display: flex; gap: 12px; flex-shrink: 0; }
+.cta-buttons .btn-primary { background: white; color: var(--accent); }
+.cta-buttons .btn-primary:hover { background: rgba(255,255,255,0.9); }
+
+@media (max-width: 900px) {
+  .categories-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .search-bar { flex-direction: column; padding: 12px; gap: 8px; border-radius: 14px; }
+  .search-field { width: 100%; }
+  .search-field input { width: 100%; }
+  .search-divider { display: none; }
+  .cta-card { flex-direction: column; text-align: center; padding: 40px 24px; }
+  .cta-buttons { flex-direction: column; width: 100%; }
+}

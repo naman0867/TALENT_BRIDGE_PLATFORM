@@ -1,0 +1,28 @@
+.post-job-page { padding-bottom: 80px; }
+.post-job-header { padding: 40px 0 28px; }
+.post-job-header h1 { font-size: 2rem; margin-bottom: 6px; }
+
+.post-job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 760px;
+}
+
+.form-section {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-section h2 { font-size: 1.1rem; margin-bottom: 4px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.checkbox-label input { width: auto; }
